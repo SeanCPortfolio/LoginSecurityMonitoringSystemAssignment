@@ -1,0 +1,74 @@
+﻿[
+  {
+    "Username": "user1",
+    "Timestamp": "2026-12-01T09:00:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "user1",
+    "Timestamp": "2026-12-01T09:01:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "user1",
+    "Timestamp": "2026-12-01T09:02:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "user1",
+    "Timestamp": "2026-12-01T09:03:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "user2",
+    "Timestamp": "2026-12-01T09:04:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "user2",
+    "Timestamp": "2026-12-01T09:05:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "user3",
+    "Timestamp": "2026-12-01T09:06:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "user3",
+    "Timestamp": "2026-12-01T09:07:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "user4",
+    "Timestamp": "2026-12-01T09:08:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": false
+  },
+  {
+    "Username": "user4",
+    "Timestamp": "2026-12-01T09:09:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "user5",
+    "Timestamp": "2026-12-01T09:10:00",
+    "IPAddress": "192.0.2.10",
+    "IsSuccessful": true
+  },
+  {
+    "Username": "user6",
+    "Timestamp": "2026-12-01T09:11:00",
+    "IPAddress": "192.0.2.20",
+    "IsSuccessful": true
+  }
+]
