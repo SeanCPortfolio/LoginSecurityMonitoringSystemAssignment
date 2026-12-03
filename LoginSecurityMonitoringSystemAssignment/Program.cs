@@ -1,1 +1,4 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using LoginSecurityMonitoring.Services;
+
+ConsoleMenu menu = new ConsoleMenu();
+menu.Run();

@@ -8,12 +8,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="Data\LoginAttempts.json" />
     <None Remove="Data\SecurityLog.txt" />
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="Data\LoginAttempts.json">
+    <Content Include="Data\Login-Attempts.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Data\SecurityLog.txt">
