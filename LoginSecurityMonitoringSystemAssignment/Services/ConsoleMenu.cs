@@ -56,14 +56,28 @@ namespace LoginSecurityMonitoring.Services
 
                         case "4":
                             Console.Write("Enter username: ");
-                            string username = Console.ReadLine() ?? "";
+                            string username = Console.ReadLine()?.Trim() ?? "";
+
+                            if (string.IsNullOrWhiteSpace(username))
+                            {
+                                Console.WriteLine("Username cannot be empty.");
+                                break;
+                            }
+
                             DisplayAttempts(
                                 search.SearchByUsername(attempts, username));
                             break;
 
                         case "5":
                             Console.Write("Enter IP address: ");
-                            string ip = Console.ReadLine() ?? "";
+                            string ip = Console.ReadLine()?.Trim() ?? "";
+
+                            if (!System.Net.IPAddress.TryParse(ip, out _))
+                            {
+                                Console.WriteLine("Please enter a valid IP address.");
+                                break;
+                            }
+
                             DisplayAttempts(
                                 search.SearchByIP(attempts, ip));
                             break;
