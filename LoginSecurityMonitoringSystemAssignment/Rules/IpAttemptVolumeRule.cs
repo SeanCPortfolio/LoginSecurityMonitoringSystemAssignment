@@ -10,7 +10,6 @@ namespace LoginSecurityMonitoring.Rules
             List<SecurityAlert> alerts = new();
 
             var addresses = attempts.GroupBy(a => a.IPAddress);
-
             foreach (var address in addresses)
             {
                 if (address.Count() > 10)
@@ -20,7 +19,6 @@ namespace LoginSecurityMonitoring.Rules
                         $"{address.Key} has made {address.Count()} login attempts."));
                 }
             }
-
             return alerts;
         }
     }

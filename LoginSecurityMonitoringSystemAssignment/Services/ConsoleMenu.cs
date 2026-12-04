@@ -116,7 +116,6 @@ namespace LoginSecurityMonitoring.Services
 
             logger.Log(logPath, "Login data loaded.");
         }
-
         private void DisplayAttempts(List<LoginAttempt> results)
         {
             if (results.Count == 0)
@@ -124,7 +123,6 @@ namespace LoginSecurityMonitoring.Services
                 Console.WriteLine("No login attempts found.");
                 return;
             }
-
             Console.WriteLine("\n=== Login Attempts ===");
 
             foreach (LoginAttempt attempt in results)
@@ -137,7 +135,6 @@ namespace LoginSecurityMonitoring.Services
                     $"{attempt.IPAddress} | {status}");
             }
         }
-
         private void AnalyseActivity()
         {
             if (attempts.Count == 0)
@@ -149,22 +146,18 @@ namespace LoginSecurityMonitoring.Services
             alerts = analyser.Analyse(attempts);
 
             Console.WriteLine($"Analysis complete. {alerts.Count} alerts found.");
-
             DisplayReport();
-
             logger.WriteReport(logPath, alerts);
         }
 
         private void DisplayReport()
         {
             Console.WriteLine("\n=== Security Report ===");
-
             if (alerts.Count == 0)
             {
                 Console.WriteLine("No security alerts available.");
                 return;
             }
-
             foreach (SecurityAlert alert in alerts)
             {
                 Console.WriteLine($"\nAlert: {alert.AlertType}");
@@ -174,7 +167,6 @@ namespace LoginSecurityMonitoring.Services
 
             Console.WriteLine($"\nTotal alerts: {alerts.Count}");
         }
-
         private void SortAttempts()
         {
             Console.WriteLine("\n=== Sorting Options ===");

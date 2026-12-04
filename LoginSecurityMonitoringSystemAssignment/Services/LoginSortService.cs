@@ -36,18 +36,15 @@ namespace LoginSecurityMonitoring.Services
                     failedCounts[attempt.Username]++;
                 }
             }
-
             return BubbleSort(attempts, (a, b) =>
                 failedCounts[b.Username].CompareTo(
                     failedCounts[a.Username]));
         }
-
         private List<LoginAttempt> BubbleSort(
             List<LoginAttempt> attempts,
             Comparison<LoginAttempt> compare)
         {
             List<LoginAttempt> sorted = new(attempts);
-
             for (int i = 0; i < sorted.Count - 1; i++)
             {
                 for (int j = 0; j < sorted.Count - i - 1; j++)
@@ -60,7 +57,6 @@ namespace LoginSecurityMonitoring.Services
                     }
                 }
             }
-
             return sorted;
         }
     }

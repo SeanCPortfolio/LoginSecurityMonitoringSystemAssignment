@@ -17,15 +17,12 @@ namespace LoginSecurityMonitoring.Services
                     results.Add(attempt);
                 }
             }
-
             return results;
         }
-
         public List<LoginAttempt> SearchByIP(
             List<LoginAttempt> attempts, string ipAddress)
         {
             List<LoginAttempt> results = new();
-
             foreach (LoginAttempt attempt in attempts)
             {
                 if (attempt.IPAddress == ipAddress)
@@ -33,7 +30,6 @@ namespace LoginSecurityMonitoring.Services
                     results.Add(attempt);
                 }
             }
-
             return results;
         }
     }

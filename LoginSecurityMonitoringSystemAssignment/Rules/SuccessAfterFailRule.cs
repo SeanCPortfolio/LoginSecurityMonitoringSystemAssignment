@@ -29,12 +29,10 @@ namespace LoginSecurityMonitoring.Rules
                                 "Suspicious Successful Login",
                                 $"{user.Key} logged in after {failedAttempts} failed attempts."));
                         }
-
                         failedAttempts = 0;
                     }
                 }
             }
-
             return alerts;
         }
     }

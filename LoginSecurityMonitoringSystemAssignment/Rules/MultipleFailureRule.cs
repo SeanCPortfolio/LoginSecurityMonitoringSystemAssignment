@@ -12,7 +12,6 @@ namespace LoginSecurityMonitoring.Rules
             var users = attempts
                 .Where(a => !a.IsSuccessful)
                 .GroupBy(a => a.Username);
-
             foreach (var user in users)
             {
                 if (user.Count() >= 3)
@@ -22,7 +21,6 @@ namespace LoginSecurityMonitoring.Rules
                         $"{user.Key} has {user.Count()} failed login attempts."));
                 }
             }
-
             return alerts;
         }
     }

@@ -13,11 +13,9 @@ namespace LoginSecurityMonitoring.Services
                 throw new FileNotFoundException(
                     "Login data file not found.");
             }
-
             try
             {
                 string json = File.ReadAllText(filePath);
-
                 var attempts =
                     JsonSerializer.Deserialize<List<LoginAttempt>>(json);
 
@@ -38,7 +36,6 @@ namespace LoginSecurityMonitoring.Services
                             "The file contains invalid login data.");
                     }
                 }
-
                 return attempts;
             }
             catch (JsonException)
@@ -55,7 +52,6 @@ namespace LoginSecurityMonitoring.Services
                 {
                     WriteIndented = true
                 });
-
             File.WriteAllText(filePath, json);
         }
     }
